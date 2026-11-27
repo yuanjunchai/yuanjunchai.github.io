@@ -28,7 +28,7 @@ I received my bachelor's degree in Electrical and Computer Engineering from Xidi
 
 <!-- and [Eric Yi](https://scholar.google.com/citations?user=UyZL660AAAAJ&hl=en) -->
 <span style="line-height:1.5;">
-Previously, I worked as a machine learning engineer for 5 years at IT companies, such as [VMware AI Lab](https://www.vmware.com/artificial-intelligence/ai-labs.html) <img src='./images/vmwarelogo.jpeg' style='width: 2.8em; vertical-align:middle;'>, focusing on LLM, agent, and RAG. Before this, I worked at [YeahMobi](https://en.yeahmobi.com/)—an affiliate of [Alibaba Group](https://www.alibabagroup.com/en-US) <img src='./images/Alibaba-Logo.png' style='width: 3.0em; vertical-align:middle;'>—as a machine learning engineer. I was responsible for all technical development of the AIGC platform [Kreado AI](https://kreadoai.com/) <img src='./images/kreado_logo.png' style='width: 2.8em; vertical-align:middle;'>, including video creation, virtual avatar, and more.
+Previously, I worked as a machine learning engineer for 4 years at IT companies, such as [VMware AI Lab](https://www.vmware.com/artificial-intelligence/ai-labs.html) <img src='./images/vmwarelogo.jpeg' style='width: 2.8em; vertical-align:middle;'>, focusing on LLM, agent, and RAG. Before this, I worked at [YeahMobi](https://en.yeahmobi.com/)—an affiliate of [Alibaba Group](https://www.alibabagroup.com/en-US) <img src='./images/Alibaba-Logo.png' style='width: 3.0em; vertical-align:middle;'>—as a machine learning engineer. I was responsible for all technical development of the AIGC platform [Kreado AI](https://kreadoai.com/) <img src='./images/kreado_logo.png' style='width: 2.8em; vertical-align:middle;'>, including video creation, virtual avatar, and more.
 </span> 
 
 <!-- <img src='./images/SparkLLM.png' style='width: 2.7em;'>, working on SparkLLM, RAG, agent and Multi-modal LLM. -->
@@ -56,7 +56,7 @@ I am currently **seeking full-time roles in AI research and engineering (Industr
 
 # 🔥 News
 <!-- - *2023.02*: &nbsp;🎉🎉 Thrilled to join iFlyTek AI Lab as MLE! We do some interesting projects on RAG-based LLM like [h2oGPT](https://github.com/h2oai/h2ogpt) (⭐️8k+). -->
-- *2026.11*: Give a talk about agentic robot at [NVIDIA Robotics Day at UW](https://events.nvidia.com/nvtechdaysuw/agenda?i=Q63bnBzkUk1j42v3-IvdG8OGBj1JzsuY).
+- *2026.11*: &nbsp;💡💡 Give a talk about agentic robot at [NVIDIA Robotics Day at UW](https://events.nvidia.com/nvtechdaysuw/agenda?i=Q63bnBzkUk1j42v3-IvdG8OGBj1JzsuY).
 - *2026.08*: Just received my MSECE from UW Seattle. Open to new opportunities!
 - *2026.06*: Just wrapped up my internship with the TikTok TnS team!
 - *2026.01*: &nbsp;🥰🥰 Excited to start my internship with the TikTok Trust & Safety (TnS) team!
@@ -205,14 +205,14 @@ CVPR 2021 Workshops (NTIRE)
 - **Pattern Recognition**
 
 # 🤝 Mentorship
-**Mentors**: I am grateful to have been mentored byhttps://www.bing.com/ck/a?!&&p=4916090e97b6ab2fa988c849cb03a893cc03d7fa79fa093807d7d95440688a02JmltdHM9MTc5MzA1OTIwMA&ptn=3&ver=2&hsh=4&fclid=05d58bae-ea96-68d1-3fe1-9de1eb2c698a&u=a1aHR0cHM6Ly93d3cuZWNlLnV3LmVkdS9hY2FkZW1pY3MvcG1wLw&ntb=1
+**Mentors**: I am grateful to have been mentored by
 - [Prof. Jenq-Neng Hwang](https://people.ece.uw.edu/hwang/) (University of Washington): embodied AI on a quadruped robot, 2026.06 - present
 - [Prof. Martin Nisser](https://www.aa.washington.edu/facultyfinder/martin-nisser) (University of Washington): Text-to-3D and ViT for 3D fabrication. 2024.12-2026.01
 - [Dr. Jiaxing Zhang](https://tabzhangjx.github.io/) (TikTok): VLM and LLM post-training, modular MoE, 2026.01 - 2026.06
 - [Dr. Liwei Jiang](https://liweijiang.me/) (UW Paul G. Allen School): LLM pluralistic benchmarking and alignment, 2024.10 - 2026.01
 
-**Mentees**: Undergraduate researchers I mentor at UW (2026, embodied AI on a quadruped robot)
-- [Caesar](https://www.linkedin.com/in/yin-liang-chen-697870352/): scene-graph-based memory module
+**Mentees**: Undergraduate researchers I mentor at UW (2026, agent for robotics on a quadruped robot)
+- [Caesar](https://www.linkedin.com/in/yin-liang-chen-697870352/): scene-graph-based memory module, SuperMimic research
 - [Ziang Tan](https://www.linkedin.com/in/ziang-tan/): gait analysis
 - [Celine Hsu](https://www.linkedin.com/in/celine-hsu-438489319/): integrating follow-up and gait analysis
 - [Saesha](https://www.linkedin.com/in/saesha-wadhwa-38439127a/): world models (from JEPA to LeWorldModel)
