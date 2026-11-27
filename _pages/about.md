@@ -39,7 +39,7 @@ Previously, I worked as a machine learning engineer for 4 years at IT companies,
 <!-- - **Generative AI**: LLM in education, LLM diversity, Multi-modal LLM, text-to-image, text-to-video -->
 <!-- - **Virtual Avatar**: 2D&3D talking face generation, voice generation, custom character -->
 <!-- - **AI in healthcare**: medical image, medical VLM -->
-- **LLM**: LM agent, RLVR, LM Pluralistic Alignment, MoE
+- **LLM**: LM agent, post-training, LM Pluralistic Alignment, MoE
 - **Multi-modality**: world model, Vision-Language Model (VLM)
 <!-- - **Spatial Intelligence**: Vision-Language Action Model (VLA) -->
 
